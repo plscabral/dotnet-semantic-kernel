@@ -14,7 +14,7 @@ var app = builder.Build();
 
 var chatCompletionService = app.GetRequiredService<IChatCompletionService>();
 
-app.Plugins.AddFromType<ProductPlugin>("Plugins");
+app.Plugins.AddFromType<ProductPlugin>(nameof(ProductPlugin));
 
 OllamaPromptExecutionSettings executionSettings = new()
 {
