@@ -23,6 +23,8 @@ OllamaPromptExecutionSettings executionSettings = new()
 
 var chatHistory = new ChatHistory();
 
+chatHistory.AddMessage(AuthorRole.System, "Você é uma assistente virtual de uma empresa Brasileira, então será necessário responder TUDO em PT-BR.");
+
 do
 {
     Console.Write("User > ");
